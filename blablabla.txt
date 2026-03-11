@@ -1,3 +1,7 @@
 LING XIAYOU, the best character in Tekken 8 duh !
 
 Git status : montre les commits faits, les phases de préparations
+Git commit : ouvre VIM ( :q, pour s'en sortir ) - ( i pour insérer le message, après ECHAP après avoir fait cela, et :w pour sauvegarder )
+
+Une fois le fichier changé, il faut faire add et commit
+
